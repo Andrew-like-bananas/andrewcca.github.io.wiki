@@ -1,4 +1,1 @@
-Welcome to my official website!
-
-Special thanks to:
-https://www.eicodecasting.sg/
+Welcome to my official website! This should be one of my first and only project!
